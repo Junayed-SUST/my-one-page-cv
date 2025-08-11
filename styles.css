@@ -1,0 +1,234 @@
+:root {
+    --primary-color: #35022c;
+    --secondary-color: #080111;
+    --text-color: #0c0000f5;
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Lato', sans-serif;
+    --interest-background-color: #7cadec; /* New variable for interest item background */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: #141313;
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.cv-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #faf3f3;
+    padding: 40px;
+}
+
+.cv-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.header-text h1 {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+.header-text p {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.contact-info {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: var(--text-color);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-item i {
+    color: var(--primary-color);
+    margin-right: 5px;
+}
+
+.contact-item a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.profile-image-container {
+    border: 3px solid var(--primary-color);
+    border-radius: 50%;
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.profile-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.content-columns {
+    display: flex;
+    gap: 40px;
+}
+
+.left-column, .right-column {
+    width: 50%;
+}
+
+.cv-section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 1.6rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+.section-content .entry {
+    margin-bottom: 20px;
+}
+
+.entry-title {
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.entry-subtitle, .entry-details, .entry-details-highlight {
+    font-size: 0.95rem;
+    margin-top: 2px;
+}
+
+.entry-details {
+    color: #973507;
+}
+
+.entry-details-highlight {
+    font-size: 0.95rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.achievement-title {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.achievement-details {
+    font-size: 0.95rem;
+    color: #49052f;
+    margin-top: 2px;
+}
+
+.project-details {
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+.project-link {
+    font-size: 1rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    margin-top: 8px;
+    display: inline-block;
+}
+
+.project-link i {
+    margin-right: 5px;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+.tag-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.skill-tag {
+    background-color: var(--interest-background-color);
+    color: var(--secondary-color);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.interest-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.interest-item {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+    .content-columns {
+        flex-direction: column;
+    }
+    
+    .left-column, .right-column {
+        width: 100%;
+    }
+    
+    .cv-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-text {
+        order: 2;
+        margin-top: 20px;
+    }
+
+    .profile-image-container {
+        order: 1;
+    }
+
+    .contact-info {
+        justify-content: center;
+    }
+}
